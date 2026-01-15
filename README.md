@@ -1,7 +1,7 @@
 ## Haeeun Song 👋
 
-* Ph.D Student at ProbAI Lab at KAIST, South Korea
-* Final degree: Bachelor at Mathematical Science at KAIST
+* Ph.D Student in Mathematical Science Department at KAIST, South Korea
+* Final degree: Bachelor, Mathematical Science at KAIST
 * My research interest: Uncertainty prediction in Machine Learning
 * 📫 Please contact me via email:
   - hesong@kaist.ac.kr (acamic email) or
